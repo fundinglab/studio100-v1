@@ -1,0 +1,106 @@
+export const content = {
+  brand: "Studio 100",
+  nav: ["Home","Team","Referenzen"],
+  servicesNav: [
+    { name:"WebMax", sub:"Schweizer Webseiten" },
+    { name:"SocialPlus Hire", sub:"Mitarbeiter gewinnen" },
+    { name:"SocialPlus Grow", sub:"Planbar Neukunden" },
+  ],
+  hero: {
+    kicker: "für wachsende Unternehmen",
+    h1: "Mehr Sichtbarkeit. Mehr Anfragen. Mehr passende Bewerbungen.",
+    p: "Wir entwickeln Webseiten und digitale Systeme, die Sie professioneller sichtbar machen, Vertrauen aufbauen und gezielt neue Kundenanfragen oder passende Bewerbungen generieren.",
+    cta: "Jetzt kostenlose Erstberatung",
+    cta2: "Kundenstimmen ansehen",
+  },
+  logoWall: ["Etter Wärmetechnik AG","PMB Bloch AG","KALT Storen GmbH","Hauser Schreinerei","Vitadreams","Climecco","Q-Net","KS Bauen","Mäusli","SJ Partner"],
+  servicesSection: {
+    kicker: "Unsere Services",
+    h2a: "Massgeschneiderte Webseiten für",
+    h2b: "sichtbares Wachstum",
+    p: "Drei fokussierte Services für mehr Sichtbarkeit, bessere Bewerbungen und planbar neue Kunden.",
+    cards: [
+      { title:"Firmen-Webseiten, die Vertrauen schaffen", desc:"Professionelle Webseite mit individuellem Design, für Sichtbarkeit, Ansehen und einen starken digitalen Auftritt.", img:"webmax", tag:"WebMax" },
+      { title:"Recruiting-Webseiten, die Bewerber anziehen", desc:"Mit Karriereseite, gezielten Werbeanzeigen und einfacher Vorqualifizierung für mehr passende Bewerbungen.", img:"hire", tag:"SocialPlus Hire" },
+      { title:"Anfrage-Webseiten, die Kunden gewinnen", desc:"Mit Landingpage, gezielten Werbeanzeigen und automatisierten Abläufen für planbar mehr Kundenanfragen.", img:"grow", tag:"SocialPlus Grow" },
+    ],
+  },
+  projects: {
+    h2a: "Einblick in ausgewählte",
+    h2b: "Kundenprojekte",
+    p: "Für jeden unserer drei Kernservices ein konkretes Projekt. So sehen Sie auf einen Blick, wie WebMax, SocialPlus Hire und SocialPlus Grow in der Praxis wirken.",
+    items: [
+      { name:"PMB Bloch AG", desc:"Moderne Unternehmenswebseite mit klarem Aufbau, starkem Auftritt und einer professionellen digitalen Präsenz.", tag:"WebMax", img:"project-1" },
+      { name:"Etter Wärmetechnik AG", desc:"Recruiting System zur gezielten Gewinnung passender Bewerber mit klar strukturierter Karriereseite.", tag:"SocialPlus Hire", img:"project-2" },
+      { name:"KALT Storen GmbH", desc:"Performance Landingpage für planbare Neukundengewinnung mit klarem Angebot und fokussierter Leadführung.", tag:"SocialPlus Grow", img:"project-3" },
+    ],
+  },
+  about: {
+    kicker: "Über uns",
+    h2a: "Vertrauen, das",
+    h2b: "Ergebnisse liefert",
+    p1: "Wir unterstützen Unternehmen in der Region Seeland bis Bern dabei, digital stärker aufzutreten und online besser gefunden zu werden. Unser Fokus liegt klar auf zwei Bereichen: moderne Webseiten und gezielte Online-Kampagnen.",
+    p2: "Mit professionellem Webdesign und massgeschneiderten Meta Kampagnen helfen wir Ihnen, passende Mitarbeiter zu gewinnen oder neue Kunden planbar anzuziehen. Persönlich, regional und auf Resultate ausgerichtet.",
+    address: "Seeblick 2, 3213 Kleinbösingen",
+  },
+  leadership: {
+    h2a: "Persönlich geführt, um Schweizer Unternehmen",
+    h2b: "gezielter voranzubringen",
+    names: "Cédric Mokus & Samuel Burger",
+    role: "Geschäftsführung & Lead Webdesign",
+    ps: [
+      "Cédric Mokus führt Studio 100 als Inhaber und Geschäftsführer mit einem klaren Ziel: Schweizer Unternehmen sollen online nicht einfach nur schön auftreten, sondern genau dort unterstützt werden, wo sie Sichtbarkeit, Anfragen und passende Bewerbungen brauchen.",
+      "Eng an seiner Seite steht Samuel Burger, Lead Webdesigner und prägende Kraft in der Umsetzung moderner Webprojekte. Ergänzt wird das Kernteam durch ausgewählte Spezialisten für Kampagnen, Beratung, Foto und Video.",
+      "Mit WebMax entwickeln wir professionelle Firmenwebseiten, die Vertrauen schaffen. Mit SocialPlus Hire helfen wir Firmen, passende Mitarbeitende zu gewinnen. Mit SocialPlus Grow generieren wir planbar neue Kundenanfragen.",
+    ],
+  },
+  team: {
+    h3a: "Fokus im Kernteam, ergänzt durch",
+    h3b: "ausgewählte Spezialisten",
+    intro: "Im Kernteam arbeiten Cédric Mokus und Samuel Burger eng an Strategie, Webdesign und digitalen Lösungen. Je nach Projekt wird dieses Fundament durch ausgewählte Spezialisten erweitert.",
+    core: [
+      { name:"Cédric Mokus", role:"Inhaber & Geschäftsführer", img:"team-cedric" },
+      { name:"Samuel Burger", role:"Lead Webdesign", img:"team-samuel" },
+    ],
+    partners: [
+      { name:"Juri Hofmann", role:"Videograf", img:"team-juri" },
+      { name:"Fabio Birgillito", role:"Senior Consultant", img:"team-fabio" },
+      { name:"Oliver Schmid", role:"Consultant", img:"team-oliver" },
+      { name:"Valérie Délétroz", role:"Consultant", img:"team-valerie" },
+      { name:"Sidney Hess", role:"Consultant", img:"team-sidney" },
+      { name:"Ilker Baliu", role:"Creative Design", img:"team-ilker" },
+      { name:"Stefan Stefkov", role:"Fotograf", img:"team-stefan" },
+    ],
+  },
+  testimonials: {
+    kicker: "Kundenstimmen",
+    h2a: "Was Kunden über die Zusammenarbeit",
+    h2b: "sagen",
+    items: [
+      { quote:"Sam Burger hat unsere neue Webseite von Grund auf neu erstellt. Die Zusammenarbeit gestaltete sich sehr angenehm. Er ist auf unsere Bedürfnisse in jedem Punkt eingegangen und hat uns mit sehr guten Inputs unterstützt.", name:"Mathias Löffel", role:"Geschäftsführer, Hauser Schreinerei GmbH" },
+      { quote:"Dank Studio 100 konnten wir unsere offene Stelle als Teamleiter Heizung & Sanitär in nur drei Wochen besetzen. Die Zusammenarbeit war angenehm und unkompliziert.", name:"Thomas Etter", role:"Geschäftsführer, Etter Wärmetechnik AG" },
+      { quote:"Man hat sehr schnell gemerkt, dass Rückmeldungen kommen und die Werbung die richtigen Leute anspricht. Für unsere Insektenschutz-Angebote war der Zeitpunkt perfekt gewählt.", name:"Romano Schafer", role:"Geschäftsführer, KALT Storen GmbH" },
+    ],
+  },
+  faq: {
+    h2a: "Noch",
+    h2b: "Fragen?",
+    p: "Falls noch etwas unklar ist, beantworten wir Ihnen die wichtigsten Fragen direkt hier.",
+    items: [
+      { q:"Wie entsteht eine professionelle Firmenhomepage?", a:"Eine professionelle Firmenhomepage beginnt mit einem klaren Verständnis für Ihr Unternehmen, Ihre Ziele und Ihre Zielgruppe. Danach entwickeln wir Struktur, Inhalte und Design so, dass Ihre Webseite Vertrauen schafft und gezielt zu Anfragen führt." },
+      { q:"Wie hilft mir eine Webseite bei mehr Kunden oder Bewerbungen?", a:"Eine gute Webseite macht Ihr Unternehmen nicht nur sichtbar, sondern zeigt direkt, warum man Ihnen vertrauen sollte. Je nach Ziel richten wir die Seite darauf aus, mehr Anfragen, bessere Bewerbungen oder beides zu erzeugen." },
+      { q:"Was ist der Unterschied zwischen WebMax, SocialPlus Hire und SocialPlus Grow?", a:"WebMax ist Ihre professionelle Firmenwebseite für Sichtbarkeit und Vertrauen. SocialPlus Hire ist auf Bewerbungen und Mitarbeitergewinnung ausgerichtet. SocialPlus Grow generiert planbar neue Kundenanfragen." },
+      { q:"Können Sie auch Fotos, Videos oder Drohnenaufnahmen erstellen?", a:"Ja. Für viele Projekte erstellen wir passendes Bild- und Videomaterial direkt vor Ort." },
+      { q:"Bieten Sie auch langfristige Unterstützung an?", a:"Ja, auf Wunsch begleiten wir Sie auch nach der Veröffentlichung weiter mit Anpassungen, neuen Inhalten und Kampagnen." },
+    ],
+  },
+  ctaFinal: {
+    h2: "Nutzen Sie die Chance! Ihr Erfolg beginnt hier.",
+    p: "Lassen Sie uns gemeinsam die beste Lösung für Ihr Unternehmen finden. Buchen Sie jetzt Ihr kostenloses Beratungsgespräch.",
+    sub: "klar, persönlich und unverbindlich",
+  },
+  footer: {
+    links: ["Karriere","Impressum","Datenschutz"],
+    copyright: "© 2026 Studio 100",
+  },
+};
